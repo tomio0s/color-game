@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎨 Adiviná el Color — by Tomi</title>
+
+  <!-- Estilos principales -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Fuente personalizada -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Encabezado -->
+  <h1>
+    🎨 Adiviná el Color
+    <br />
+    <span id="colorDisplay">rgb(???, ???, ???)</span>
+  </h1>
+
+  <!-- Barra de controles -->
+  <div id="stripe">
+    <button id="reset">🎲 Nuevos Colores</button>
+    <span id="message"></span>
+    <div class="modes">
+      <!-- Usamos data-mode para no depender del texto del botón -->
+      <button class="mode selected" data-mode="hard">Difícil</button>
+      <button class="mode" data-mode="easy">Fácil</button>
+    </div>
+  </div>
+
+  <!-- Cuadrados de colores -->
+  <div class="container">
+    <div class="square"></div>
+    <div class="square"></div>
+    <div class="square"></div>
+    <div class="square"></div>
+    <div class="square"></div>
+    <div class="square"></div>
+  </div>
+
+  <!-- Pie de página personalizado -->
+  <footer>
+    <p>Creado por <strong>Tomi</strong></p>
+  </footer>
+
+  <!-- Script del juego -->
+  <script src="script.js"></script>
+</body>
+</html>
